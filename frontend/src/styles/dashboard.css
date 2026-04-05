@@ -1,0 +1,139 @@
+
+.dashboard {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.clock-card {
+  position: relative;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: white;
+  border-radius: 24px;
+  padding: 50px 40px;
+  text-align: center;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+  margin-bottom: 48px;
+}
+
+.clock-date {
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+.clock-time {
+  font-size: 64px;
+  font-weight: 700;
+  margin-top: 10px;
+  letter-spacing: 2px;
+}
+
+.status-badge {
+  padding: 8px 18px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.status-idle { background: #334155; }
+.status-working { background: #16a34a; }
+.status-break { background: #f59e0b; }
+.status-finished { background: #ef4444; }
+
+.dashboard-status {
+  position: absolute;
+  top: 25px;
+  right: 30px;
+}
+.action-buttons {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+  margin-bottom: 56px;
+}
+
+.action-btn {
+  flex: 1;
+  min-width: 140px;
+  padding: 16px 16px;
+  border-radius: 16px;
+  border: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.2s ease;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+}
+
+.action-btn:hover:not(:disabled) {
+  transform: translateY(-4px);
+}
+
+.action-btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.btn-blue { background: #2563eb; color: white; }
+.btn-red { background: #ef4444; color: white; }
+.btn-gray { background: #e5e7eb; color: #9ca3af; }
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: clamp(20px, 2vw, 40px);
+  margin-top: 30px;
+}
+
+.summary-box {
+  background: #f1f5f9;
+  border-radius: 18px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.summary-item {
+  background: #e2e8f0;
+  padding: 20px;
+  border-radius: 14px;
+}
+
+.label {
+  font-size: 13px;
+  color: #64748b;
+}
+
+.value {
+  font-size: 22px;
+  font-weight: 700;
+  margin-top: 8px;
+}
+
+.timeline-empty {
+  color: #94a3b8;
+  margin-top: 20px;
+}
+
+@media (max-width: 1024px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .summary-box {
+    grid-template-columns: 1fr;
+  }
+
+  .action-buttons {
+    flex-direction: column;
+  }
+}
+
+.main-summary {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
